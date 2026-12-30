@@ -1,7 +1,7 @@
 # P5 收尾：推送与分支保护说明
 
 > 状态：workflow 与本地 CI 模拟已就绪；**推送后 GitHub Actions 才会实跑**。
-> 仓库 remote 已配置：`https://github.com/zack2323-c/GitHubBooster.git`（本地提交 `86103e4`，工作区干净）。
+> 仓库 remote 已配置：`https://github.com/xlc-z/GitHubBooster.git`（本地提交 `86103e4`，工作区干净）。
 
 ## 1. 推送
 
